@@ -1,0 +1,59 @@
+{
+  "nodes": [
+    {
+      "end_sleep_time": 0.5,
+      "interaction_action": {
+        "click_element": {
+          "command": "locator(\"xpath=/html/body/div/div/div/aside/div[2]/ul/li/ul/li[2]/a\")",
+          "prompt_instructions": "Click the recorded link element with accessible name \"Mystery\"."
+        }
+      },
+      "type": "action_node"
+    },
+    {
+      "end_sleep_time": 0.0,
+      "interaction_action": {
+        "max_tries": 1,
+        "scroll": {
+          "pages": 1.0
+        }
+      },
+      "type": "action_node"
+    },
+    {
+      "end_sleep_time": 0.0,
+      "interaction_action": {
+        "max_tries": 1,
+        "scroll": {
+          "pages": 1.0
+        }
+      },
+      "type": "action_node"
+    },
+    {
+      "end_sleep_time": 0.5,
+      "interaction_action": {
+        "click_element": {
+          "command": "locator(\"xpath=/html/body/div/div/div/div/section/div[2]/div/ul/li[2]/a\")",
+          "prompt_instructions": "Click the recorded link element with accessible name \"next\"."
+        }
+      },
+      "type": "action_node"
+    },
+    {
+      "end_sleep_time": 0.5,
+      "interaction_action": {
+        "click_element": {
+          "command": "locator(\"a[title=\\\"The Girl You Lost\\\"]\")",
+          "prompt_instructions": "Click the recorded link element with accessible name \"The Girl You Lost\" and with title=\"The Girl You Lost\"."
+        }
+      },
+      "type": "action_node"
+    }
+  ],
+  "parameters": {
+    "generated_parameters": {},
+    "input_parameters": {}
+  },
+  "url": "https://books.toscrape.com/"
+}

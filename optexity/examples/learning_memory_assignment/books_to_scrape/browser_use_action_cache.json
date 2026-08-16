@@ -1,0 +1,392 @@
+{
+  "all_observed_steps": [
+    {
+      "browser_action": {
+        "action_details": {},
+        "action_type": "click_element",
+        "original_action_name": "click",
+        "temporary_browser_use_element_index": 175,
+        "unhandled_action_arguments": {}
+      },
+      "browser_action_result": {
+        "has_reported_error": false,
+        "judge_failure_reason": null,
+        "judge_verdict": null,
+        "reported_success": null,
+        "status": "executed_without_reported_error"
+      },
+      "cached_automation_decision": {
+        "decision": "waiting_for_locator_validation",
+        "deterministic_candidate_number": 1,
+        "explanation": "The 'click' action executed without a reported error and has evidence-derived locator candidates. A fresh Playwright replay must validate the chosen locator and action effect.",
+        "included_in_deterministic_candidates": true
+      },
+      "element_used": {
+        "accessibility_name": "Mystery",
+        "html_tag": "a",
+        "locator_relevant_attributes": {},
+        "recorded_xpath": "html/body/div/div/div/aside/div[2]/ul/li/ul/li[2]/a"
+      },
+      "history_location": {
+        "action_inside_history_item": 0,
+        "browser_use_history_item": 0
+      },
+      "page_before_action_batch": {
+        "snapshot_scope": "history_item_before_action_batch",
+        "title": "All products | Books to Scrape - Sandbox",
+        "url": "https://books.toscrape.com/"
+      },
+      "redundancy_check": {
+        "explanation": "No redundancy was proven from the recorded history.",
+        "related_step_number": null,
+        "status": "no_redundancy_detected"
+      },
+      "step_number": 1
+    },
+    {
+      "browser_action": {
+        "action_details": {
+          "down": true,
+          "pages": 1.0
+        },
+        "action_type": "scroll",
+        "original_action_name": "scroll",
+        "temporary_browser_use_element_index": null,
+        "unhandled_action_arguments": {}
+      },
+      "browser_action_result": {
+        "has_reported_error": false,
+        "judge_failure_reason": null,
+        "judge_verdict": null,
+        "reported_success": null,
+        "status": "executed_without_reported_error"
+      },
+      "cached_automation_decision": {
+        "decision": "ready_for_replay_validation",
+        "deterministic_candidate_number": 2,
+        "explanation": "The 'scroll' action executed without a reported error and has a typed direct replay candidate. A fresh replay must still validate its effect.",
+        "included_in_deterministic_candidates": true
+      },
+      "element_used": null,
+      "history_location": {
+        "action_inside_history_item": 0,
+        "browser_use_history_item": 1
+      },
+      "page_before_action_batch": {
+        "snapshot_scope": "history_item_before_action_batch",
+        "title": "books.toscrape.com/catalogue/category/books/mystery_3/index.html",
+        "url": "https://books.toscrape.com/catalogue/category/books/mystery_3/index.html"
+      },
+      "redundancy_check": {
+        "explanation": "No redundancy was proven from the recorded history.",
+        "related_step_number": null,
+        "status": "no_redundancy_detected"
+      },
+      "step_number": 2
+    },
+    {
+      "browser_action": {
+        "action_details": {
+          "down": true,
+          "pages": 1.0
+        },
+        "action_type": "scroll",
+        "original_action_name": "scroll",
+        "temporary_browser_use_element_index": null,
+        "unhandled_action_arguments": {}
+      },
+      "browser_action_result": {
+        "has_reported_error": false,
+        "judge_failure_reason": null,
+        "judge_verdict": null,
+        "reported_success": null,
+        "status": "executed_without_reported_error"
+      },
+      "cached_automation_decision": {
+        "decision": "ready_for_replay_validation",
+        "deterministic_candidate_number": 3,
+        "explanation": "The 'scroll' action executed without a reported error and has a typed direct replay candidate. A fresh replay must still validate its effect.",
+        "included_in_deterministic_candidates": true
+      },
+      "element_used": null,
+      "history_location": {
+        "action_inside_history_item": 0,
+        "browser_use_history_item": 2
+      },
+      "page_before_action_batch": {
+        "snapshot_scope": "history_item_before_action_batch",
+        "title": "books.toscrape.com/catalogue/category/books/mystery_3/index.html",
+        "url": "https://books.toscrape.com/catalogue/category/books/mystery_3/index.html"
+      },
+      "redundancy_check": {
+        "explanation": "This action exactly repeats the preceding executed action on the same recorded target. It must remain until a fresh replay proves it can be removed.",
+        "related_step_number": 2,
+        "status": "suspected_redundant"
+      },
+      "step_number": 3
+    },
+    {
+      "browser_action": {
+        "action_details": {},
+        "action_type": "click_element",
+        "original_action_name": "click",
+        "temporary_browser_use_element_index": 3113,
+        "unhandled_action_arguments": {}
+      },
+      "browser_action_result": {
+        "has_reported_error": false,
+        "judge_failure_reason": null,
+        "judge_verdict": null,
+        "reported_success": null,
+        "status": "executed_without_reported_error"
+      },
+      "cached_automation_decision": {
+        "decision": "waiting_for_locator_validation",
+        "deterministic_candidate_number": 4,
+        "explanation": "The 'click' action executed without a reported error and has evidence-derived locator candidates. A fresh Playwright replay must validate the chosen locator and action effect.",
+        "included_in_deterministic_candidates": true
+      },
+      "element_used": {
+        "accessibility_name": "next",
+        "html_tag": "a",
+        "locator_relevant_attributes": {},
+        "recorded_xpath": "html/body/div/div/div/div/section/div[2]/div/ul/li[2]/a"
+      },
+      "history_location": {
+        "action_inside_history_item": 0,
+        "browser_use_history_item": 3
+      },
+      "page_before_action_batch": {
+        "snapshot_scope": "history_item_before_action_batch",
+        "title": "books.toscrape.com/catalogue/category/books/mystery_3/index.html",
+        "url": "https://books.toscrape.com/catalogue/category/books/mystery_3/index.html"
+      },
+      "redundancy_check": {
+        "explanation": "No redundancy was proven from the recorded history.",
+        "related_step_number": null,
+        "status": "no_redundancy_detected"
+      },
+      "step_number": 4
+    },
+    {
+      "browser_action": {
+        "action_details": {},
+        "action_type": "click_element",
+        "original_action_name": "click",
+        "temporary_browser_use_element_index": 4567,
+        "unhandled_action_arguments": {}
+      },
+      "browser_action_result": {
+        "has_reported_error": false,
+        "judge_failure_reason": null,
+        "judge_verdict": null,
+        "reported_success": null,
+        "status": "executed_without_reported_error"
+      },
+      "cached_automation_decision": {
+        "decision": "waiting_for_locator_validation",
+        "deterministic_candidate_number": 5,
+        "explanation": "The 'click' action executed without a reported error and has evidence-derived locator candidates. A fresh Playwright replay must validate the chosen locator and action effect.",
+        "included_in_deterministic_candidates": true
+      },
+      "element_used": {
+        "accessibility_name": "The Girl You Lost",
+        "html_tag": "a",
+        "locator_relevant_attributes": {
+          "title": "The Girl You Lost"
+        },
+        "recorded_xpath": "html/body/div/div/div/div/section/div[2]/ol/li[9]/article/h3/a"
+      },
+      "history_location": {
+        "action_inside_history_item": 0,
+        "browser_use_history_item": 4
+      },
+      "page_before_action_batch": {
+        "snapshot_scope": "history_item_before_action_batch",
+        "title": "books.toscrape.com/catalogue/category/books/mystery_3/page-2.html",
+        "url": "https://books.toscrape.com/catalogue/category/books/mystery_3/page-2.html"
+      },
+      "redundancy_check": {
+        "explanation": "No redundancy was proven from the recorded history.",
+        "related_step_number": null,
+        "status": "no_redundancy_detected"
+      },
+      "step_number": 5
+    },
+    {
+      "browser_action": {
+        "action_details": {},
+        "action_type": "report_task_completion",
+        "original_action_name": "done",
+        "temporary_browser_use_element_index": null,
+        "unhandled_action_arguments": {}
+      },
+      "browser_action_result": {
+        "has_reported_error": false,
+        "judge_failure_reason": null,
+        "judge_verdict": true,
+        "reported_success": true,
+        "status": "task_completed_successfully"
+      },
+      "cached_automation_decision": {
+        "decision": "exclude_terminal_action",
+        "deterministic_candidate_number": null,
+        "explanation": "This action reports task completion and does not interact with the webpage.",
+        "included_in_deterministic_candidates": false
+      },
+      "element_used": null,
+      "history_location": {
+        "action_inside_history_item": 0,
+        "browser_use_history_item": 5
+      },
+      "page_before_action_batch": {
+        "snapshot_scope": "history_item_before_action_batch",
+        "title": "books.toscrape.com/catalogue/the-girl-you-lost_66/index.html",
+        "url": "https://books.toscrape.com/catalogue/the-girl-you-lost_66/index.html"
+      },
+      "redundancy_check": {
+        "explanation": "No redundancy was proven from the recorded history.",
+        "related_step_number": null,
+        "status": "no_redundancy_detected"
+      },
+      "step_number": 6
+    }
+  ],
+  "cache_format_version": "1.3",
+  "cache_status": "draft_requires_locator_validation",
+  "conversion_summary": {
+    "deterministic_adapter_required_steps": 0,
+    "deterministic_candidates": 5,
+    "excluded_failed_steps": 0,
+    "excluded_not_executed_steps": 0,
+    "excluded_observation_steps": 0,
+    "excluded_terminal_steps": 1,
+    "issues_found": 0,
+    "manual_review_steps": 0,
+    "requires_agentic_handling": 0,
+    "suspected_redundant_steps": 1,
+    "total_observed_steps": 6,
+    "unsupported_steps": 0,
+    "withheld_source_run_steps": 0
+  },
+  "deterministic_step_candidates": [
+    {
+      "candidate_kind": "locator",
+      "candidate_number": 1,
+      "chosen_playwright_locator": null,
+      "highest_ranked_unvalidated_locator": "locator(\"xpath=/html/body/div/div/div/aside/div[2]/ul/li/ul/li[2]/a\")",
+      "playwright_action": {
+        "action_type": "click"
+      },
+      "playwright_code_preview": "page.locator(\"xpath=/html/body/div/div/div/aside/div[2]/ul/li/ul/li[2]/a\").click()",
+      "playwright_locator_options": [
+        {
+          "appears_dynamic": false,
+          "built_from": [
+            "element_used.recorded_xpath"
+          ],
+          "locator_name": "recorded_xpath",
+          "playwright_command": "locator(\"xpath=/html/body/div/div/div/aside/div[2]/ul/li/ul/li[2]/a\")",
+          "ranking_score": 10,
+          "validation": {
+            "status": "not_tested"
+          }
+        }
+      ],
+      "source_step_number": 1
+    },
+    {
+      "candidate_kind": "direct",
+      "candidate_number": 2,
+      "direct_action": {
+        "action_type": "scroll",
+        "down": true,
+        "pages": 1.0
+      },
+      "source_step_number": 2
+    },
+    {
+      "candidate_kind": "direct",
+      "candidate_number": 3,
+      "direct_action": {
+        "action_type": "scroll",
+        "down": true,
+        "pages": 1.0
+      },
+      "source_step_number": 3
+    },
+    {
+      "candidate_kind": "locator",
+      "candidate_number": 4,
+      "chosen_playwright_locator": null,
+      "highest_ranked_unvalidated_locator": "locator(\"xpath=/html/body/div/div/div/div/section/div[2]/div/ul/li[2]/a\")",
+      "playwright_action": {
+        "action_type": "click"
+      },
+      "playwright_code_preview": "page.locator(\"xpath=/html/body/div/div/div/div/section/div[2]/div/ul/li[2]/a\").click()",
+      "playwright_locator_options": [
+        {
+          "appears_dynamic": false,
+          "built_from": [
+            "element_used.recorded_xpath"
+          ],
+          "locator_name": "recorded_xpath",
+          "playwright_command": "locator(\"xpath=/html/body/div/div/div/div/section/div[2]/div/ul/li[2]/a\")",
+          "ranking_score": 10,
+          "validation": {
+            "status": "not_tested"
+          }
+        }
+      ],
+      "source_step_number": 4
+    },
+    {
+      "candidate_kind": "locator",
+      "candidate_number": 5,
+      "chosen_playwright_locator": null,
+      "highest_ranked_unvalidated_locator": "locator(\"a[title=\\\"The Girl You Lost\\\"]\")",
+      "playwright_action": {
+        "action_type": "click"
+      },
+      "playwright_code_preview": "page.locator(\"a[title=\\\"The Girl You Lost\\\"]\").click()",
+      "playwright_locator_options": [
+        {
+          "appears_dynamic": false,
+          "built_from": [
+            "element_used.html_tag",
+            "element_used.locator_relevant_attributes.title"
+          ],
+          "locator_name": "title_attribute",
+          "playwright_command": "locator(\"a[title=\\\"The Girl You Lost\\\"]\")",
+          "ranking_score": 68,
+          "validation": {
+            "status": "not_tested"
+          }
+        },
+        {
+          "appears_dynamic": false,
+          "built_from": [
+            "element_used.recorded_xpath"
+          ],
+          "locator_name": "recorded_xpath",
+          "playwright_command": "locator(\"xpath=/html/body/div/div/div/div/section/div[2]/ol/li[9]/article/h3/a\")",
+          "ranking_score": 10,
+          "validation": {
+            "status": "not_tested"
+          }
+        }
+      ],
+      "source_step_number": 5
+    }
+  ],
+  "issues": [],
+  "original_run": {
+    "starting_url": "https://books.toscrape.com/",
+    "task_completed": true,
+    "task_instruction": "Using only the visible website UI, open the Mystery category, use the Next link to navigate to page 2, and open the product page for The Girl You Lost. Finish successfully only when the final product page visibly shows the exact title The Girl You Lost, the Mystery breadcrumb, price £12.29, and In stock. Do not use JavaScript or evaluate, extraction tools, a search engine, direct URL navigation, files, or a new tab.",
+    "task_succeeded": true
+  },
+  "source_history": {
+    "file_name": "raw_history.json"
+  }
+}

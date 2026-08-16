@@ -1,0 +1,9 @@
+{
+  "artifact_name": "raw_history.json",
+  "committed": false,
+  "reason": "Raw Browser Use history contains model reasoning and complete DOM/browser state.",
+  "sha256": "80437b01bf73441bd8a954a84e5e1b9ef90bbe96bd09492ae450c81d0cefd46b",
+  "bytes": 31221,
+  "source_url": "https://www.roboform.com/filling-test-all-fields",
+  "task": "Fill the full name as myname, address line one as xyz, address line two as abc, and city as SF."
+}

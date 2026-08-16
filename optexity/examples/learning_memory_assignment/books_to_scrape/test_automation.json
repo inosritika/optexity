@@ -1,0 +1,27 @@
+{
+  "url": "https://books.toscrape.com/",
+  "max_retries": 0,
+  "parameters": {
+    "input_parameters": {
+      "stock_ticker": [
+        "unused"
+      ]
+    },
+    "generated_parameters": {}
+  },
+  "nodes": [
+    {
+      "type": "action_node",
+      "interaction_action": {
+        "agentic_task": {
+          "task": "Using only the visible website UI, open the Mystery category, use the Next link to navigate to page 2, and open the product page for The Girl You Lost. Finish successfully only when the final product page visibly shows the exact title The Girl You Lost, the Mystery breadcrumb, price £12.29, and In stock. Do not use JavaScript or evaluate, extraction tools, a search engine, direct URL navigation, files, or a new tab.",
+          "max_steps": 12,
+          "backend": "browser_use",
+          "use_vision": false,
+          "keep_alive": true
+        }
+      },
+      "end_sleep_time": 0
+    }
+  ]
+}
