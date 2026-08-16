@@ -1,0 +1,457 @@
+{
+  "all_observed_steps": [
+    {
+      "browser_action": {
+        "action_details": {
+          "clear_existing_text": true,
+          "text": "myname"
+        },
+        "action_type": "enter_text",
+        "original_action_name": "input",
+        "temporary_browser_use_element_index": 20
+      },
+      "browser_action_result": {
+        "has_reported_error": false,
+        "reported_success": null,
+        "status": "executed_without_reported_error"
+      },
+      "cached_automation_decision": {
+        "decision": "waiting_for_locator_validation",
+        "deterministic_candidate_number": 1,
+        "explanation": "The input action executed without a reported error and has evidence-derived locator candidates. A fresh Playwright replay must validate the chosen locator.",
+        "included_in_deterministic_candidates": true
+      },
+      "element_used": {
+        "accessibility_name": null,
+        "html_tag": "input",
+        "locator_relevant_attributes": {
+          "name": "04fullname",
+          "type": "text"
+        },
+        "recorded_xpath": "html/body/div[2]/form/div/div[1]/div[5]/div[2]/input"
+      },
+      "history_location": {
+        "action_inside_history_item": 0,
+        "browser_use_history_item": 0
+      },
+      "page_before_action_batch": {
+        "snapshot_scope": "history_item_before_action_batch",
+        "title": "RoboForm Tutorials - Form Filler: Filling Your Information into Online Forms with One Click",
+        "url": "https://www.roboform.com/filling-test-all-fields"
+      },
+      "redundancy_check": {
+        "explanation": "No redundancy was proven from the recorded history.",
+        "related_step_number": null,
+        "status": "no_redundancy_detected"
+      },
+      "step_number": 1
+    },
+    {
+      "browser_action": {
+        "action_details": {
+          "clear_existing_text": true,
+          "text": "xyz"
+        },
+        "action_type": "enter_text",
+        "original_action_name": "input",
+        "temporary_browser_use_element_index": 23
+      },
+      "browser_action_result": {
+        "has_reported_error": false,
+        "reported_success": null,
+        "status": "executed_without_reported_error"
+      },
+      "cached_automation_decision": {
+        "decision": "waiting_for_locator_validation",
+        "deterministic_candidate_number": 2,
+        "explanation": "The input action executed without a reported error and has evidence-derived locator candidates. A fresh Playwright replay must validate the chosen locator.",
+        "included_in_deterministic_candidates": true
+      },
+      "element_used": {
+        "accessibility_name": null,
+        "html_tag": "input",
+        "locator_relevant_attributes": {
+          "name": "10address1",
+          "type": "text"
+        },
+        "recorded_xpath": "html/body/div[2]/form/div/div[1]/div[8]/div[2]/input"
+      },
+      "history_location": {
+        "action_inside_history_item": 1,
+        "browser_use_history_item": 0
+      },
+      "page_before_action_batch": {
+        "snapshot_scope": "history_item_before_action_batch",
+        "title": "RoboForm Tutorials - Form Filler: Filling Your Information into Online Forms with One Click",
+        "url": "https://www.roboform.com/filling-test-all-fields"
+      },
+      "redundancy_check": {
+        "explanation": "No redundancy was proven from the recorded history.",
+        "related_step_number": null,
+        "status": "no_redundancy_detected"
+      },
+      "step_number": 2
+    },
+    {
+      "browser_action": {
+        "action_details": {
+          "clear_existing_text": true,
+          "text": "abc"
+        },
+        "action_type": "enter_text",
+        "original_action_name": "input",
+        "temporary_browser_use_element_index": 24
+      },
+      "browser_action_result": {
+        "has_reported_error": false,
+        "reported_success": null,
+        "status": "executed_without_reported_error"
+      },
+      "cached_automation_decision": {
+        "decision": "waiting_for_locator_validation",
+        "deterministic_candidate_number": 3,
+        "explanation": "The input action executed without a reported error and has evidence-derived locator candidates. A fresh Playwright replay must validate the chosen locator.",
+        "included_in_deterministic_candidates": true
+      },
+      "element_used": {
+        "accessibility_name": null,
+        "html_tag": "input",
+        "locator_relevant_attributes": {
+          "name": "11address2",
+          "type": "text"
+        },
+        "recorded_xpath": "html/body/div[2]/form/div/div[1]/div[9]/div[2]/input"
+      },
+      "history_location": {
+        "action_inside_history_item": 2,
+        "browser_use_history_item": 0
+      },
+      "page_before_action_batch": {
+        "snapshot_scope": "history_item_before_action_batch",
+        "title": "RoboForm Tutorials - Form Filler: Filling Your Information into Online Forms with One Click",
+        "url": "https://www.roboform.com/filling-test-all-fields"
+      },
+      "redundancy_check": {
+        "explanation": "No redundancy was proven from the recorded history.",
+        "related_step_number": null,
+        "status": "no_redundancy_detected"
+      },
+      "step_number": 3
+    },
+    {
+      "browser_action": {
+        "action_details": {
+          "clear_existing_text": true,
+          "text": "SF"
+        },
+        "action_type": "enter_text",
+        "original_action_name": "input",
+        "temporary_browser_use_element_index": 25
+      },
+      "browser_action_result": {
+        "has_reported_error": false,
+        "reported_success": null,
+        "status": "executed_without_reported_error"
+      },
+      "cached_automation_decision": {
+        "decision": "waiting_for_locator_validation",
+        "deterministic_candidate_number": 4,
+        "explanation": "The input action executed without a reported error and has evidence-derived locator candidates. A fresh Playwright replay must validate the chosen locator.",
+        "included_in_deterministic_candidates": true
+      },
+      "element_used": {
+        "accessibility_name": null,
+        "html_tag": "input",
+        "locator_relevant_attributes": {
+          "name": "13adr_city",
+          "type": "text"
+        },
+        "recorded_xpath": "html/body/div[2]/form/div/div[1]/div[10]/div[2]/input"
+      },
+      "history_location": {
+        "action_inside_history_item": 0,
+        "browser_use_history_item": 1
+      },
+      "page_before_action_batch": {
+        "snapshot_scope": "history_item_before_action_batch",
+        "title": "RoboForm Tutorials - Form Filler: Filling Your Information into Online Forms with One Click",
+        "url": "https://www.roboform.com/filling-test-all-fields"
+      },
+      "redundancy_check": {
+        "explanation": "No redundancy was proven from the recorded history.",
+        "related_step_number": null,
+        "status": "no_redundancy_detected"
+      },
+      "step_number": 4
+    },
+    {
+      "browser_action": {
+        "action_details": {},
+        "action_type": "report_task_completion",
+        "original_action_name": "done",
+        "temporary_browser_use_element_index": null
+      },
+      "browser_action_result": {
+        "has_reported_error": false,
+        "reported_success": true,
+        "status": "task_completed_successfully"
+      },
+      "cached_automation_decision": {
+        "decision": "exclude_terminal_action",
+        "deterministic_candidate_number": null,
+        "explanation": "This action reports task completion and does not interact with the webpage.",
+        "included_in_deterministic_candidates": false
+      },
+      "element_used": null,
+      "history_location": {
+        "action_inside_history_item": 0,
+        "browser_use_history_item": 2
+      },
+      "page_before_action_batch": {
+        "snapshot_scope": "history_item_before_action_batch",
+        "title": "RoboForm Tutorials - Form Filler: Filling Your Information into Online Forms with One Click",
+        "url": "https://www.roboform.com/filling-test-all-fields"
+      },
+      "redundancy_check": {
+        "explanation": "No redundancy was proven from the recorded history.",
+        "related_step_number": null,
+        "status": "no_redundancy_detected"
+      },
+      "step_number": 5
+    }
+  ],
+  "cache_format_version": "1.0",
+  "cache_status": "draft_requires_locator_validation",
+  "conversion_summary": {
+    "deterministic_candidates": 4,
+    "excluded_failed_steps": 0,
+    "excluded_not_executed_steps": 0,
+    "excluded_terminal_steps": 1,
+    "issues_found": 0,
+    "manual_review_steps": 0,
+    "requires_agentic_handling": 0,
+    "suspected_redundant_steps": 0,
+    "total_observed_steps": 5,
+    "withheld_source_run_steps": 0
+  },
+  "deterministic_step_candidates": [
+    {
+      "candidate_number": 1,
+      "chosen_playwright_locator": null,
+      "highest_ranked_unvalidated_locator": "locator(\"input[name=\\\"04fullname\\\"]\")",
+      "playwright_action": {
+        "action_type": "fill",
+        "input_text": "myname"
+      },
+      "playwright_code_preview": "page.locator(\"input[name=\\\"04fullname\\\"]\").fill(\"myname\")",
+      "playwright_locator_options": [
+        {
+          "appears_dynamic": false,
+          "built_from": [
+            "element_used.html_tag",
+            "element_used.locator_relevant_attributes.name"
+          ],
+          "locator_name": "name_attribute",
+          "playwright_command": "locator(\"input[name=\\\"04fullname\\\"]\")",
+          "ranking_score": 84,
+          "validation": {
+            "status": "not_tested"
+          }
+        },
+        {
+          "appears_dynamic": false,
+          "built_from": [
+            "element_used.html_tag",
+            "element_used.locator_relevant_attributes.name",
+            "element_used.locator_relevant_attributes.type"
+          ],
+          "locator_name": "name_and_type_attributes",
+          "playwright_command": "locator(\"input[name=\\\"04fullname\\\"][type=\\\"text\\\"]\")",
+          "ranking_score": 82,
+          "validation": {
+            "status": "not_tested"
+          }
+        },
+        {
+          "appears_dynamic": false,
+          "built_from": [
+            "element_used.recorded_xpath"
+          ],
+          "locator_name": "recorded_xpath",
+          "playwright_command": "locator(\"xpath=/html/body/div[2]/form/div/div[1]/div[5]/div[2]/input\")",
+          "ranking_score": 10,
+          "validation": {
+            "status": "not_tested"
+          }
+        }
+      ],
+      "source_step_number": 1
+    },
+    {
+      "candidate_number": 2,
+      "chosen_playwright_locator": null,
+      "highest_ranked_unvalidated_locator": "locator(\"input[name=\\\"10address1\\\"]\")",
+      "playwright_action": {
+        "action_type": "fill",
+        "input_text": "xyz"
+      },
+      "playwright_code_preview": "page.locator(\"input[name=\\\"10address1\\\"]\").fill(\"xyz\")",
+      "playwright_locator_options": [
+        {
+          "appears_dynamic": false,
+          "built_from": [
+            "element_used.html_tag",
+            "element_used.locator_relevant_attributes.name"
+          ],
+          "locator_name": "name_attribute",
+          "playwright_command": "locator(\"input[name=\\\"10address1\\\"]\")",
+          "ranking_score": 84,
+          "validation": {
+            "status": "not_tested"
+          }
+        },
+        {
+          "appears_dynamic": false,
+          "built_from": [
+            "element_used.html_tag",
+            "element_used.locator_relevant_attributes.name",
+            "element_used.locator_relevant_attributes.type"
+          ],
+          "locator_name": "name_and_type_attributes",
+          "playwright_command": "locator(\"input[name=\\\"10address1\\\"][type=\\\"text\\\"]\")",
+          "ranking_score": 82,
+          "validation": {
+            "status": "not_tested"
+          }
+        },
+        {
+          "appears_dynamic": false,
+          "built_from": [
+            "element_used.recorded_xpath"
+          ],
+          "locator_name": "recorded_xpath",
+          "playwright_command": "locator(\"xpath=/html/body/div[2]/form/div/div[1]/div[8]/div[2]/input\")",
+          "ranking_score": 10,
+          "validation": {
+            "status": "not_tested"
+          }
+        }
+      ],
+      "source_step_number": 2
+    },
+    {
+      "candidate_number": 3,
+      "chosen_playwright_locator": null,
+      "highest_ranked_unvalidated_locator": "locator(\"input[name=\\\"11address2\\\"]\")",
+      "playwright_action": {
+        "action_type": "fill",
+        "input_text": "abc"
+      },
+      "playwright_code_preview": "page.locator(\"input[name=\\\"11address2\\\"]\").fill(\"abc\")",
+      "playwright_locator_options": [
+        {
+          "appears_dynamic": false,
+          "built_from": [
+            "element_used.html_tag",
+            "element_used.locator_relevant_attributes.name"
+          ],
+          "locator_name": "name_attribute",
+          "playwright_command": "locator(\"input[name=\\\"11address2\\\"]\")",
+          "ranking_score": 84,
+          "validation": {
+            "status": "not_tested"
+          }
+        },
+        {
+          "appears_dynamic": false,
+          "built_from": [
+            "element_used.html_tag",
+            "element_used.locator_relevant_attributes.name",
+            "element_used.locator_relevant_attributes.type"
+          ],
+          "locator_name": "name_and_type_attributes",
+          "playwright_command": "locator(\"input[name=\\\"11address2\\\"][type=\\\"text\\\"]\")",
+          "ranking_score": 82,
+          "validation": {
+            "status": "not_tested"
+          }
+        },
+        {
+          "appears_dynamic": false,
+          "built_from": [
+            "element_used.recorded_xpath"
+          ],
+          "locator_name": "recorded_xpath",
+          "playwright_command": "locator(\"xpath=/html/body/div[2]/form/div/div[1]/div[9]/div[2]/input\")",
+          "ranking_score": 10,
+          "validation": {
+            "status": "not_tested"
+          }
+        }
+      ],
+      "source_step_number": 3
+    },
+    {
+      "candidate_number": 4,
+      "chosen_playwright_locator": null,
+      "highest_ranked_unvalidated_locator": "locator(\"input[name=\\\"13adr_city\\\"]\")",
+      "playwright_action": {
+        "action_type": "fill",
+        "input_text": "SF"
+      },
+      "playwright_code_preview": "page.locator(\"input[name=\\\"13adr_city\\\"]\").fill(\"SF\")",
+      "playwright_locator_options": [
+        {
+          "appears_dynamic": false,
+          "built_from": [
+            "element_used.html_tag",
+            "element_used.locator_relevant_attributes.name"
+          ],
+          "locator_name": "name_attribute",
+          "playwright_command": "locator(\"input[name=\\\"13adr_city\\\"]\")",
+          "ranking_score": 84,
+          "validation": {
+            "status": "not_tested"
+          }
+        },
+        {
+          "appears_dynamic": false,
+          "built_from": [
+            "element_used.html_tag",
+            "element_used.locator_relevant_attributes.name",
+            "element_used.locator_relevant_attributes.type"
+          ],
+          "locator_name": "name_and_type_attributes",
+          "playwright_command": "locator(\"input[name=\\\"13adr_city\\\"][type=\\\"text\\\"]\")",
+          "ranking_score": 82,
+          "validation": {
+            "status": "not_tested"
+          }
+        },
+        {
+          "appears_dynamic": false,
+          "built_from": [
+            "element_used.recorded_xpath"
+          ],
+          "locator_name": "recorded_xpath",
+          "playwright_command": "locator(\"xpath=/html/body/div[2]/form/div/div[1]/div[10]/div[2]/input\")",
+          "ranking_score": 10,
+          "validation": {
+            "status": "not_tested"
+          }
+        }
+      ],
+      "source_step_number": 4
+    }
+  ],
+  "issues": [],
+  "original_run": {
+    "starting_url": "https://www.roboform.com/filling-test-all-fields",
+    "task_completed": true,
+    "task_instruction": "fill the full name as myname, address line one as xyz and line 2 as abc, city as SF",
+    "task_succeeded": true
+  },
+  "source_history": {
+    "file_name": "raw_history.json"
+  }
+}

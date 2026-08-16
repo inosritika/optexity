@@ -1,0 +1,9 @@
+{
+  "artifact_name": "raw_history.json",
+  "committed": false,
+  "reason": "Raw Browser Use history contains model reasoning and complete DOM/browser state.",
+  "sha256": "3656e324a46789ba2db9a5de2709449380534d8710da90b314a7c5ffa2dd7ba8",
+  "bytes": 55582,
+  "source_url": "https://books.toscrape.com/",
+  "task": "Open Mystery, navigate with Next to page 2, open The Girl You Lost, and verify its breadcrumb, price, and stock using only visible UI."
+}

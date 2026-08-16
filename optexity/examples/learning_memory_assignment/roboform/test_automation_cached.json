@@ -1,0 +1,73 @@
+{
+  "url": "https://www.roboform.com/filling-test-all-fields",
+  "max_retries": 0,
+  "parameters": {
+    "input_parameters": {},
+    "generated_parameters": {}
+  },
+  "nodes": [
+    {
+      "type": "action_node",
+      "interaction_action": {
+        "max_tries": 2,
+        "max_timeout_seconds_per_try": 1.0,
+        "input_text": {
+          "command": "locator(\"input[name=\\\"04fullname\\\"]\")",
+          "input_text": "myname",
+          "fill_or_type": "fill",
+          "skip_prompt": true
+        }
+      },
+      "end_sleep_time": 0
+    },
+    {
+      "type": "action_node",
+      "interaction_action": {
+        "max_tries": 2,
+        "max_timeout_seconds_per_try": 1.0,
+        "input_text": {
+          "command": "locator(\"input[name=\\\"10address1\\\"]\")",
+          "input_text": "xyz",
+          "fill_or_type": "fill",
+          "skip_prompt": true
+        }
+      },
+      "end_sleep_time": 0
+    },
+    {
+      "type": "action_node",
+      "interaction_action": {
+        "max_tries": 2,
+        "max_timeout_seconds_per_try": 1.0,
+        "input_text": {
+          "command": "locator(\"input[name=\\\"11address2\\\"]\")",
+          "input_text": "abc",
+          "fill_or_type": "fill",
+          "skip_prompt": true
+        }
+      },
+      "end_sleep_time": 0
+    },
+    {
+      "type": "action_node",
+      "interaction_action": {
+        "max_tries": 2,
+        "max_timeout_seconds_per_try": 1.0,
+        "input_text": {
+          "command": "locator(\"input[name=\\\"13adr_city\\\"]\")",
+          "input_text": "SF",
+          "fill_or_type": "fill",
+          "skip_prompt": true
+        }
+      },
+      "end_sleep_time": 0
+    },
+    {
+      "type": "action_node",
+      "python_script_action": {
+        "execution_code": "async def code_fn(page):\n    checks = [\n        (1, 'input[name=\"04fullname\"]', 'myname'),\n        (2, 'input[name=\"10address1\"]', 'xyz'),\n        (3, 'input[name=\"11address2\"]', 'abc'),\n        (4, 'input[name=\"13adr_city\"]', 'SF'),\n    ]\n    failures = []\n    for candidate_number, selector, expected_value in checks:\n        locator = page.locator(selector)\n        match_count = await locator.count()\n        if match_count != 1:\n            failures.append(f'candidate {candidate_number}: expected 1 match, found {match_count}')\n            continue\n        actual_value = await locator.input_value()\n        if actual_value != expected_value:\n            failures.append(f'candidate {candidate_number}: expected {expected_value!r}, got {actual_value!r}')\n    if failures:\n        raise AssertionError('RoboForm cached replay failed: ' + '; '.join(failures))\n    print('RoboForm cached replay verified')"
+      },
+      "end_sleep_time": 0
+    }
+  ]
+}

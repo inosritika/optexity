@@ -1,0 +1,22 @@
+website,workflow_group,run,recorded_model_invocations,workflow_action_llm_calls,final_judge_llm_calls,calculated_total_tokens,memory_layer_seconds,cost_usd,result
+StockAnalysis,focused,discovery,5,,,33034,37.649,0.0191106,passed
+StockAnalysis,focused,draft_replay,1,0,1,3640,9.766,0.0014751,passed
+StockAnalysis,focused,active_replay,1,0,1,3663,9.588,0.0014604,passed
+Selenium Web Form,focused,discovery,4,,,20329,24.848,0.0107055,passed
+Selenium Web Form,focused,draft_replay,1,0,1,1753,9.288,0.0009304,passed
+Selenium Web Form,focused,active_replay,1,0,1,1727,9.449,0.0008979,passed
+Reviews,focused,discovery,5,,,35672,69.201,0.0161972,passed
+Reviews,focused,draft_replay,1,0,1,6515,9.542,0.0025727,passed
+Reviews,focused,active_replay,1,0,1,6537,8.811,0.0026002,passed
+Dynamic Buttons,focused,discovery,9,,,55851,129.053,0.0237931,passed
+Dynamic Buttons,focused,draft_replay,1,0,1,3381,40.265,0.0014214,passed
+Dynamic Buttons,focused,active_replay,1,0,1,3466,31.370,0.0015433,passed
+Webscraper Product,multi_page,discovery,5,,,30226,67.618,0.0135492,passed
+Webscraper Product,multi_page,draft_replay,1,0,1,2673,22.861,0.0013842,passed
+Webscraper Product,multi_page,active_replay,1,0,1,2532,13.334,0.0012392,passed
+Books to Scrape,multi_page,discovery,7,,,49530,30.590284,0.0207462,passed
+Books to Scrape,multi_page,draft_replay,1,0,1,2884,13.273024,0.0014430,passed
+Books to Scrape,multi_page,active_replay,1,0,1,2829,12.252344,0.0014055,passed
+DemoBlaze,multi_page,discovery,9,,,53959,48.969454,0.0257489,passed
+DemoBlaze,multi_page,draft_replay,1,0,1,1997,21.405363,0.0009755,passed
+DemoBlaze,multi_page,active_replay,1,0,1,2174,21.601320,0.0011855,passed
